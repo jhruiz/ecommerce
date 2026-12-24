@@ -372,5 +372,11 @@ $( document ).ready(function() {
     cargarValEnv();
     obtenerItems();
     gestionarHeaderDinamico();
+
+    // Menú hamburguesa (< 992px): abre/cierra el panel del header
+    $('#nav-toggle-apple').on('click', function () {
+        const abierto = $('.main-navbar').toggleClass('nav-open').hasClass('nav-open');
+        $(this).attr('aria-expanded', abierto ? 'true' : 'false');
+    });
     
 });

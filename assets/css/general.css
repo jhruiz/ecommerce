@@ -30,8 +30,8 @@
 .side-cart {
     position: fixed;
     top: 0;
-    right: -450px;
-    width: 400px;
+    right: calc(-1 * min(400px, 100vw) - 50px);
+    width: min(400px, 100vw); /* En móvil nunca más ancho que la pantalla */
     height: 100vh;
     background: #fff;
     z-index: 10000;
@@ -321,9 +321,4 @@
     white-space: nowrap;
 }
 
-.logo-container img {
-    height: 60px !important; /* Ajusta este valor según prefieras */
-    width: auto;
-    object-fit: contain;
-    display: block;
-}
+/* El tamaño del logo del header se define en banner.css (.logo-container img) */

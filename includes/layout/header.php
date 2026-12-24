@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
     <head>
 
@@ -17,6 +17,7 @@
 
         <!-- Additional CSS Files -->
         <link rel="stylesheet" href="assets/css/fontawesome.css">
+        <link rel="stylesheet" href="assets/css/components.css">
         <link rel="stylesheet" href="assets/css/general.css">
         <link rel="stylesheet" href="assets/css/banner.css">
         <link rel="stylesheet" href="assets/css/footer.css">
@@ -31,10 +32,12 @@
 
     </head>
 
+    <body>
+
     <header class="main-navbar">
         
         <div class="container-fluid px-4">
-            <div class="row align-items-center justify-content-between py-2">
+            <div class="row align-items-center justify-content-between py-1">
                 
                 <div class="col-auto">
                     <a href="index.php" class="logo-container">
@@ -42,7 +45,7 @@
                     </a>
                 </div>
 
-                <div class="col-auto d-none d-xl-block">
+                <div class="col-auto nav-col-apple" id="nav-col-apple">
                     <nav class="nav-links-wrapper" id="menu-principal-miggoshop">
                         <a href="index.php" class="nav-item-apple">Inicio</a>
                         <a href="about-us.php" class="nav-item-apple">Sobre nosotros</a>
@@ -66,11 +69,18 @@
                         <span class="apple-cart-badge" id="cntItems">0</span>
                     </a>
 
+                    <button type="button" class="nav-toggle-apple d-lg-none" id="nav-toggle-apple" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-col-apple">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <line x1="3" y1="7" x2="21" y2="7"></line>
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="17" x2="21" y2="17"></line>
+                        </svg>
+                    </button>
+
                 </div>
             </div>
         </div>
     </header>
-    <body>
 
     <div id="cart-overlay" class="cart-overlay" onclick="closeCart()"></div>
 
