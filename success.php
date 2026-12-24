@@ -3,7 +3,7 @@
   $id_wompi = isset($_GET['id']) ? $_GET['id'] : 'N/A';
 ?>
 
-<div class="container text-center" style="margin-top: 150px;">
+<div class="container text-center" style="margin-top: 40px;">
     <div class="apple-card p-5 mx-auto" style="max-width: 600px;">
         <div class="mb-4">
             <i class="fa fa-clock-o fa-5x text-warning"></i>

@@ -20,7 +20,7 @@
 .timeline-apple li.active .text { color: #333; font-weight: bold; }
 </style>
 
-<div class="products call-to-action" style="margin-top: 120px; min-height: 90vh; background-color: #fbfbfb;">
+<div class="products call-to-action" style="margin-top: 40px; min-height: 90vh; background-color: #f5f5f7;">
     <div class="container-fluid" style="padding: 0 50px;">
         <div class="row">
             

@@ -6,7 +6,7 @@
   $order_id = isset($_GET['order']) ? $_GET['order'] : 'N/A';
 ?>
 
-<div class="container text-center" style="margin-top: 30px; margin-bottom: 100px;">
+<div class="container text-center" style="margin-top: 40px; margin-bottom: 100px;">
     <div class="apple-card p-5 mx-auto" style="max-width: 600px;">
         <div class="mb-4">
             <i class="fa fa-check-circle fa-5x text-success"></i>

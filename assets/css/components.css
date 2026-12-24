@@ -1,33 +1,63 @@
 /* Componentes compartidos por todas las páginas (header.php y checkout.php) */
 
-/* Botón primario azul */
-.btn-apple-primary {
-    background: #0071e3; color: #fff; border: none; padding: 18px;
-    border-radius: 12px; font-weight: 600; font-size: 17px;
-    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    display: inline-block; text-decoration: none; cursor: pointer;
+/* Botón primario azul unificado (4 nombres históricos, un solo estilo).
+   El ancho completo lo define cada contexto (w-100 o regla del contenedor). */
+.btn-apple-primary,
+.apple-btn-primary,
+.btn-apple-buy,
+.btn-apple-checkout {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px 24px;
+    border: none;
+    border-radius: var(--r-md);
+    background: var(--accent);
+    color: #fff;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color var(--dur) var(--ease), transform var(--dur) var(--ease);
 }
-.btn-apple-primary:hover { background: #0077ed; color: #fff; text-decoration: none; transform: scale(1.02); }
+
+.btn-apple-primary:hover,
+.apple-btn-primary:hover,
+.btn-apple-buy:hover,
+.btn-apple-checkout:hover {
+    background: var(--accent-hover);
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn-apple-primary:active,
+.apple-btn-primary:active,
+.btn-apple-buy:active,
+.btn-apple-checkout:active {
+    transform: scale(0.98);
+}
 
 /* Botón secundario en píldora */
 .btn-apple-secondary {
-    background-color: #f5f5f7; /* Gris seda de Apple */
-    color: #0071e3;            /* Azul institucional */
-    border: none;
+    display: inline-block;
     padding: 10px 20px;
-    border-radius: 980px;      /* Forma de píldora redonda */
+    border: none;
+    border-radius: var(--r-pill);
+    background-color: var(--bg-subtle);
+    color: var(--accent);
+    font-family: inherit;
     font-size: 13px;
     font-weight: 600;
     cursor: pointer;
-    transition: all 0.2s ease;
-    display: inline-block;
-    outline: none;
+    transition: background-color var(--dur) var(--ease), transform var(--dur) var(--ease);
 }
 
 .btn-apple-secondary:hover {
-    background-color: #e8e8ed;
+    background-color: var(--line-soft);
+    color: var(--accent);
     text-decoration: none;
-    transform: scale(1.02);
 }
 
 .btn-apple-secondary:active {

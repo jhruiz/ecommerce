@@ -8,7 +8,6 @@
         <meta name="description" content="">
         <meta name="author" content="">
         <link rel="icon" href="assets/images/favicon.ico">
-        <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
 
         <title id="nombreEmpresa"></title>
 
@@ -16,17 +15,18 @@
         <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
         <!-- Additional CSS Files -->
+        <link rel="stylesheet" href="assets/css/tokens.css?v=2">
         <link rel="stylesheet" href="assets/css/fontawesome.css">
-        <link rel="stylesheet" href="assets/css/components.css">
-        <link rel="stylesheet" href="assets/css/general.css">
-        <link rel="stylesheet" href="assets/css/banner.css">
-        <link rel="stylesheet" href="assets/css/footer.css">
-        <link rel="stylesheet" href="assets/css/index/index.css">
-        <link rel="stylesheet" href="assets/css/whatsapp/whatsapp.css">
-        <link rel="stylesheet" href="assets/css/loginsus/login.css">
-        <link rel="stylesheet" href="assets/css/loginsus/suscription.css">
-        <link rel="stylesheet" href="assets/css/productdetails/product-details.css">
-        <link rel="stylesheet" href="assets/css/orders/my_orders.css">
+        <link rel="stylesheet" href="assets/css/components.css?v=2">
+        <link rel="stylesheet" href="assets/css/general.css?v=2">
+        <link rel="stylesheet" href="assets/css/banner.css?v=2">
+        <link rel="stylesheet" href="assets/css/footer.css?v=2">
+        <link rel="stylesheet" href="assets/css/index/index.css?v=2">
+        <link rel="stylesheet" href="assets/css/whatsapp/whatsapp.css?v=2">
+        <link rel="stylesheet" href="assets/css/loginsus/login.css?v=2">
+        <link rel="stylesheet" href="assets/css/loginsus/suscription.css?v=2">
+        <link rel="stylesheet" href="assets/css/productdetails/product-details.css?v=2">
+        <link rel="stylesheet" href="assets/css/orders/my_orders.css?v=2">
         
         <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 

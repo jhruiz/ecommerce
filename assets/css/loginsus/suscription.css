@@ -73,20 +73,9 @@
     margin-bottom: 20px;
 }
 
-.apple-btn-primary {
+/* Boton principal: estilo base en components.css; aqui solo el ancho propio del registro */
+.form-footer .apple-btn-primary {
     padding: 16px 40px;
-    background: #0071e3;
-    color: white;
-    border-radius: 25px; /* Más redondeado para diferenciar del login */
-    font-weight: 500;
-    border: none;
-    cursor: pointer;
-    transition: transform 0.2s;
-}
-
-.apple-btn-primary:hover {
-    transform: scale(1.03);
-    background: #0077ed;
 }
 
 /* Responsive para celulares */

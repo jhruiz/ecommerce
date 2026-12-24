@@ -1,8 +1,8 @@
 /* 1. Contenedor y Espaciado */
 .product-details-wrapper {
-    padding: 120px 0 60px;
+    padding: 40px 0 60px;
     background: #ffffff;
-    font-family: 'Poppins', sans-serif;
+    font-family: inherit;
 }
 
 /* 2. Galería (thumbnails a la izquierda) */
@@ -129,23 +129,10 @@
     margin-bottom: 20px;
 }
 
-/* Botón Apple Azul */
+/* Boton de compra: estilo base en components.css; aqui solo ancho completo */
 .btn-apple-buy {
-    background: #0071e3;
-    color: #fff;
-    border: none;
     width: 100%;
     padding: 18px;
-    border-radius: 14px;
-    font-size: 17px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.3s;
-}
-
-.btn-apple-buy:hover {
-    background: #0077ed;
-    box-shadow: 0 8px 20px rgba(0, 113, 227, 0.3);
 }
 
 /* Badges */

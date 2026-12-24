@@ -5,7 +5,7 @@
     padding-top: 60px !important;
     padding-bottom: 20px !important;
     margin-top: 80px !important; /* Espacio para que no choque con el paginador */
-    font-family: 'Inter', sans-serif;
+    font-family: inherit;
     color: #1d1d1f;
 }
 
