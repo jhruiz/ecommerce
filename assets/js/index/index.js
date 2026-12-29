@@ -79,21 +79,36 @@ var generarVistaImagenes = function(data) {
         // 4. Armamos el link final
         var linkWsp = "https://api.whatsapp.com/send/?phone=57" + celular + "&text=" + mensajeEncoded + "&type=phone_number&app_absent=0";
 
+        // 5. Badges solo con datos reales de la API (oferta y stock bajo)
+        var badgeHtml = "";
+        var pMax = parseFloat(element.precio_maximo);
+        var pVenta = parseFloat(element.precio_venta);
+        var stockActual = parseFloat(element.existenciaactual);
+        if (pMax > pVenta && pVenta >= 0) {
+            badgeHtml += '<span class="card-badge is-sale">Oferta -' + Math.round((pMax - pVenta) / pMax * 100) + '%</span>';
+        }
+        if (stockActual > 0 && stockActual <= 5) {
+            badgeHtml += '<span class="card-badge is-low">Últimas ' + stockActual + '</span>';
+        }
+        var catAttr = String(element.categoria || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+        var ariaNombre = String(nombreProd || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+
         listPdrHtml += `
-        <div class="col-xl-3 col-lg-4 col-sm-6 mb-4">
+        <div class="col-xl-3 col-lg-4 col-sm-6 mb-4" data-cat="${catAttr}">
             <div class="apple-card">
+                ${badgeHtml ? '<div class="card-badges">' + badgeHtml + '</div>' : ''}
                 <div class="apple-card-image-wrapper" onclick="redirectItemDetail(${element.id})" style="cursor:pointer;">
-                    <img src="${imgUrl}" alt="${nombreProd}">
+                    <img src="${imgUrl}" alt="${nombreProd}" loading="lazy" decoding="async">
                 </div>
                 <div class="apple-card-details">
                     <div class="product-meta-subtle">Cod: ${codProd} | Ref: ${refProd}</div>
                     <h4 class="apple-card-title">${nombreProd}</h4>
                     <div class="apple-card-price">${valPdr}</div>
                     <div class="apple-card-actions">
-                        <button class="btn-icon-only btn-cart-icon" title="Añadir al carrito" onclick="cambiarCantidad(${element.id})">
-                            ${iconCart}
+                        <button class="btn-card-add" title="Añadir al carrito" aria-label="Añadir ${ariaNombre} al carrito" onclick="cambiarCantidad(${element.id})">
+                            ${iconCart}<span>Añadir</span>
                         </button>
-                        <a href="${linkWsp}" target="_blank" class="btn-icon-only btn-wsp-icon" onclick="event.stopPropagation();">
+                        <a href="${linkWsp}" target="_blank" rel="noopener" class="btn-card-wsp" title="Consultar por WhatsApp" aria-label="Consultar ${ariaNombre} por WhatsApp" onclick="event.stopPropagation();">
                             ${iconWsp}
                         </a>
                     </div>
@@ -134,7 +149,7 @@ var obtenerProductos = function( pag, busqueda = null ) {
                 /** Agrega el paginador */
                 paginador();                             
             } else {
-                $('#prods_availables').html('<div class="col-12 text-center py-5"><h3 class="text-muted">No encontramos productos que coincidan.</h3></div>');
+                $('#prods_availables').html('<div class="col-12 empty-results"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg><h3>No encontramos productos</h3><p>Prueba con otra palabra o revisa la ortografía.</p></div>');
                 notificarUsuario("No se encontraron resultados", "info"); 
                 cantidadItems = 0;  
                 paginador();         
