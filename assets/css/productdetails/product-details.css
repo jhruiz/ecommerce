@@ -240,6 +240,28 @@
     background: #86868b; /* Se oscurece al pasar el mouse */
 }
 
+/* Sección de sugeridos (antes con estilos inline en product-details.php) */
+.latest-products {
+    margin-top: 50px;
+    border-top: 1px solid var(--line-soft);
+    padding-top: 40px;
+}
+
+.latest-products .section-heading {
+    margin-bottom: 30px;
+}
+
+.latest-products .section-heading h2 {
+    font-size: var(--fs-h2);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+.purchase-section {
+    border: 1px solid var(--brand-tint-2);
+    background: linear-gradient(160deg, var(--brand-tint) 0%, #f5f5f7 100%);
+}
+
 /* Ajuste para las listas que vienen de la DB */
 #descripcionPpal ul {
     padding-left: 20px;

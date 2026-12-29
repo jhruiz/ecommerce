@@ -234,6 +234,32 @@
     }
 
 .trselected {
-  background-color: lightblue;
+  background-color: var(--brand-tint-2);
   color: black;
 }
+
+/* Mis pedidos (antes en un <style> inline de my-orders.php) */
+.orders-page { margin-top: 40px; min-height: 90vh; background-color: var(--bg-subtle); padding-bottom: 48px; }
+.orders-inner { padding: 0 16px; }
+@media (min-width: 768px) { .orders-inner { padding: 0 32px; } }
+@media (min-width: 1200px) { .orders-inner { padding: 0 50px; } }
+
+.orders-page .apple-card { background: #fff; border-radius: 16px; border: 1px solid var(--line-soft); box-shadow: var(--shadow-1); margin-bottom: 20px; overflow: hidden; }
+.orders-page .apple-card h5 { font-weight: 800; letter-spacing: -0.02em; }
+.orders-detail { min-height: 500px; }
+.orders-empty { display: flex; flex-direction: column; justify-content: center; min-height: 500px; }
+.orders-empty-icon { color: var(--brand); opacity: 0.35; }
+.orders-empty h5 { color: var(--text-2); }
+
+.trpedido { cursor: pointer; transition: background-color 0.2s ease; }
+.trpedido:hover { background: var(--brand-tint); }
+.table-active-miggoshop { background-color: var(--brand-tint-2) !important; border-left: 4px solid var(--brand); }
+
+/* Timeline horizontal */
+.timeline-apple { display: flex !important; justify-content: space-between; list-style: none; padding: 0; margin: 40px 0; position: relative; width: 100%; }
+.timeline-apple::before { content: ''; position: absolute; top: 20px; left: 10%; right: 10%; height: 2px; background: #eee; z-index: 1; }
+.timeline-apple li { flex: 1; text-align: center; position: relative; z-index: 2; }
+.timeline-apple li .icon { width: 40px; height: 40px; background: #fff; border: 2px solid #eee; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px; color: #ccc; }
+.timeline-apple li.active .icon { background: var(--brand-grad); border-color: var(--brand); color: var(--on-brand); }
+.timeline-apple li .text { font-size: 12px; color: #6e6e73; display: block; }
+.timeline-apple li.active .text { color: #333; font-weight: bold; }

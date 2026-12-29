@@ -51,10 +51,10 @@
               </div>
             </div>
         </div>
-        <div class="latest-products" style="margin-top: 50px; border-top: 1px solid #eee; padding-top: 40px;">
+        <div class="latest-products">
             <div class="container">
-                <div class="section-heading" style="margin-bottom: 30px;">
-                    <h2 style="font-size: 24px; font-weight: 600;">También te puede interesar</h2>
+                <div class="section-heading">
+                    <h2>También te puede interesar</h2>
                 </div>
                 <div class="row" id="imgGrupos">
                     </div>
