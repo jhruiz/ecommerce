@@ -52,13 +52,14 @@
     border-radius: 12px;
     font-size: 15px;
     background-color: #ffffff;
-    transition: all 0.2s;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.apple-group input:focus {
-    border-color: #0066cc;
+.apple-group input:focus,
+.apple-group select:focus {
+    border-color: var(--brand);
     outline: none;
-    box-shadow: 0 0 0 4px rgba(0,102,204,0.1);
+    box-shadow: 0 0 0 4px var(--brand-tint-2);
 }
 
 /* Botón y Footer */

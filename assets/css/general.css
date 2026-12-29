@@ -118,10 +118,16 @@
 .btn-continue-shopping {
     width: 100%;
     background: transparent;
-    color: #0071e3;
+    color: var(--brand-ink);
     border: none;
     font-size: 15px;
+    font-weight: 600;
+    padding: 8px;
     cursor: pointer;
+}
+
+.btn-continue-shopping:hover {
+    text-decoration: underline;
 }
 
 .cart-item {
@@ -170,7 +176,7 @@
     font-size: 20px;
     color: #86868b;
     cursor: pointer;
-    transition: all 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
     line-height: 1;
     padding: 0;
 }
@@ -238,7 +244,7 @@
     cursor: pointer;
     padding: 8px;
     border-radius: 8px;
-    transition: all 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -273,7 +279,7 @@
     cursor: pointer;
     color: #1d1d1f;
     font-size: 11px; /* Iconos pequeños */
-    transition: all 0.2s;
+    transition: background-color 0.2s ease;
 }
 
 .stepper-btn:hover {

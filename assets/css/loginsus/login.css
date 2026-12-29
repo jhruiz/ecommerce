@@ -49,12 +49,12 @@
     border-radius: 12px;
     font-size: 16px;
     color: #1d1d1f;
-    transition: all 0.3s ease;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
 .apple-input-group input:focus {
-    border-color: #0066cc;
-    box-shadow: 0 0 0 4px rgba(0, 102, 204, 0.1);
+    border-color: var(--brand);
+    box-shadow: 0 0 0 4px var(--brand-tint-2);
     outline: none;
 }
 
@@ -83,10 +83,10 @@
 }
 
 .apple-link {
-    color: #0066cc;
+    color: var(--brand-ink);
     text-decoration: none;
     font-size: 14px;
-    font-weight: 400;
+    font-weight: 600;
 }
 
 .apple-link:hover {
