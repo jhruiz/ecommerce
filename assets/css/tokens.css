@@ -1,5 +1,18 @@
-/* Tokens de diseño compartidos (header.php y checkout.php lo cargan primero) */
+/* Tokens de diseño compartidos (header.php y checkout.php lo cargan primero).
+   Los valores de marca de abajo son el default (#0071e3); el <style id="brand-theme">
+   que imprime includes/theme.php los sobrescribe con el color de env.json. */
 :root {
+    /* Marca */
+    --brand: #0071e3;
+    --brand-rgb: 0, 113, 227;
+    --brand-2: #005dba;
+    --brand-dark: #0051a3;
+    --brand-ink: #0071e3;
+    --on-brand: #ffffff;
+    --brand-grad: linear-gradient(135deg, #0071e3 0%, #005dba 100%);
+    --brand-tint: #ebf4fd;
+    --brand-tint-2: #d6e8fb;
+
     /* Color */
     --bg: #ffffff;
     --bg-subtle: #f5f5f7;
@@ -8,27 +21,51 @@
     --text-2: #6e6e73;
     --line: #d2d2d7;
     --line-soft: #e8e8ed;
-    --accent: #0071e3;
-    --accent-hover: #0077ed;
-    --accent-text: #0066cc;
+    --accent: var(--brand);
+    --accent-hover: var(--brand-dark);
+    --accent-text: var(--brand-ink);
     --success: #34c759;
     --warn: #ff9f0a;
     --danger: #ff3b30;
 
     /* Tipografía: una sola familia (stack del sistema, SF en Apple) */
     --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --fs-display: clamp(2rem, 5.2vw, 3.5rem);
+    --fs-h2: clamp(1.5rem, 3vw, 2.125rem);
 
     /* Forma */
     --r-sm: 8px;
     --r-md: 12px;
     --r-lg: 18px;
+    --r-xl: 28px;
     --r-pill: 980px;
     --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.04), 0 2px 8px rgba(0, 0, 0, 0.06);
     --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.1);
+    --shadow-brand: 0 12px 30px rgba(var(--brand-rgb), 0.28);
+    --shadow-brand-sm: 0 6px 16px rgba(var(--brand-rgb), 0.24);
+
+    /* Espacios */
+    --sp-1: 4px;
+    --sp-2: 8px;
+    --sp-3: 12px;
+    --sp-4: 16px;
+    --sp-5: 24px;
+    --sp-6: 32px;
+    --sp-7: 48px;
+    --sp-8: 64px;
 
     /* Movimiento */
     --ease: cubic-bezier(0.25, 0.1, 0.25, 1);
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     --dur: 0.2s;
+}
+
+/* Sombras teñidas con color-mix donde el navegador lo soporta (el rgba de arriba es el fallback) */
+@supports (color: color-mix(in srgb, red 50%, blue)) {
+    :root {
+        --shadow-brand: 0 12px 30px color-mix(in srgb, var(--brand) 28%, transparent);
+        --shadow-brand-sm: 0 6px 16px color-mix(in srgb, var(--brand) 24%, transparent);
+    }
 }
 
 html { -webkit-text-size-adjust: 100%; }
@@ -38,9 +75,13 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
+h1, h2, h3 {
+    letter-spacing: -0.02em;
+}
+
 /* Foco visible para teclado (no afecta al clic con mouse) */
 :focus-visible {
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--brand-ink);
     outline-offset: 2px;
 }
 

@@ -1,6 +1,6 @@
 /* Componentes compartidos por todas las páginas (header.php y checkout.php) */
 
-/* Botón primario azul unificado (4 nombres históricos, un solo estilo).
+/* Botón primario con degradado de marca (4 nombres históricos, un solo estilo).
    El ancho completo lo define cada contexto (w-100 o regla del contenedor). */
 .btn-apple-primary,
 .apple-btn-primary,
@@ -12,23 +12,25 @@
     padding: 16px 24px;
     border: none;
     border-radius: var(--r-md);
-    background: var(--accent);
-    color: #fff;
+    background: var(--brand-grad);
+    color: var(--on-brand);
     font-family: inherit;
     font-size: 1rem;
     font-weight: 600;
     line-height: 1.2;
     text-decoration: none;
     cursor: pointer;
-    transition: background-color var(--dur) var(--ease), transform var(--dur) var(--ease);
+    box-shadow: var(--shadow-brand-sm);
+    transition: filter var(--dur) var(--ease), box-shadow var(--dur) var(--ease), transform var(--dur) var(--ease);
 }
 
 .btn-apple-primary:hover,
 .apple-btn-primary:hover,
 .btn-apple-buy:hover,
 .btn-apple-checkout:hover {
-    background: var(--accent-hover);
-    color: #fff;
+    filter: brightness(1.06);
+    box-shadow: var(--shadow-brand);
+    color: var(--on-brand);
     text-decoration: none;
 }
 
@@ -39,27 +41,136 @@
     transform: scale(0.98);
 }
 
-/* Botón secundario en píldora */
+/* Botón secundario en píldora, con tinte de marca */
 .btn-apple-secondary {
     display: inline-block;
     padding: 10px 20px;
-    border: none;
+    border: 1px solid transparent;
     border-radius: var(--r-pill);
-    background-color: var(--bg-subtle);
-    color: var(--accent);
+    background-color: var(--brand-tint);
+    color: var(--brand-ink);
     font-family: inherit;
     font-size: 13px;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color var(--dur) var(--ease), transform var(--dur) var(--ease);
+    transition: background-color var(--dur) var(--ease), border-color var(--dur) var(--ease), transform var(--dur) var(--ease);
 }
 
 .btn-apple-secondary:hover {
-    background-color: var(--line-soft);
-    color: var(--accent);
+    background-color: var(--brand-tint-2);
+    border-color: var(--brand);
+    color: var(--brand-ink);
     text-decoration: none;
 }
 
 .btn-apple-secondary:active {
     transform: scale(0.98);
+}
+
+/* Botón claro para usar sobre fondos de marca (hero) */
+.btn-brand-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: var(--r-pill);
+    background: #ffffff;
+    color: var(--brand-ink);
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+
+.btn-brand-light:hover {
+    color: var(--brand-ink);
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+/* Icono de estado (success / gracias) */
+.status-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    margin-bottom: var(--sp-5);
+}
+
+.status-icon.is-ok {
+    background: rgba(52, 199, 89, 0.14);
+    color: #1f9d45;
+}
+
+.status-icon.is-warn {
+    background: rgba(255, 159, 10, 0.16);
+    color: #b86e00;
+}
+
+.status-icon svg {
+    width: 44px;
+    height: 44px;
+}
+
+.status-card {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: clamp(24px, 5vw, 48px);
+    background: #ffffff;
+    border-radius: var(--r-xl);
+    box-shadow: var(--shadow-2);
+    text-align: center;
+}
+
+.status-card h1,
+.status-card h2 {
+    font-size: var(--fs-h2);
+    font-weight: 800;
+    margin-bottom: var(--sp-3);
+}
+
+.status-page {
+    margin: 40px 0 100px;
+}
+
+/* Utilidades de revelado (ui-enhance.js añade .is-visible) */
+.js .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+}
+
+.js .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: opacity 0.55s var(--ease-out) var(--d, 0ms), transform 0.55s var(--ease-out) var(--d, 0ms);
+}
+
+/* Estado vacío con icono (carrito, checkout) */
+.empty-cart-msg {
+    color: var(--text-2);
+}
+
+.empty-cart-msg .empty-ico {
+    color: var(--brand);
+    opacity: 0.85;
+    margin-bottom: var(--sp-4);
+}
+
+.empty-cart-msg .empty-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--text);
+    margin: 0 0 var(--sp-1);
+}
+
+.empty-cart-msg .empty-sub {
+    font-size: 0.9rem;
+    margin: 0;
 }

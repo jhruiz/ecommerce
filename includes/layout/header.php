@@ -1,3 +1,4 @@
+<?php require_once __DIR__ . '/../theme.php'; ?>
 <!DOCTYPE html>
 <html lang="es">
 
@@ -5,28 +6,34 @@
 
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="">
+        <meta name="description" content="<?= ui_e(ui_store_name()) ?>">
         <meta name="author" content="">
         <link rel="icon" href="assets/images/favicon.ico">
+        <script>document.documentElement.className += ' js';</script>
 
-        <title id="nombreEmpresa"></title>
+        <title id="nombreEmpresa"><?= ui_e(ui_store_name()) ?></title>
 
         <!-- Bootstrap core CSS -->
         <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
 
         <!-- Additional CSS Files -->
-        <link rel="stylesheet" href="assets/css/tokens.css?v=2">
+        <link rel="stylesheet" href="assets/css/tokens.css?v=3">
         <link rel="stylesheet" href="assets/css/fontawesome.css">
-        <link rel="stylesheet" href="assets/css/components.css?v=2">
-        <link rel="stylesheet" href="assets/css/general.css?v=2">
-        <link rel="stylesheet" href="assets/css/banner.css?v=2">
-        <link rel="stylesheet" href="assets/css/footer.css?v=2">
-        <link rel="stylesheet" href="assets/css/index/index.css?v=2">
-        <link rel="stylesheet" href="assets/css/whatsapp/whatsapp.css?v=2">
-        <link rel="stylesheet" href="assets/css/loginsus/login.css?v=2">
-        <link rel="stylesheet" href="assets/css/loginsus/suscription.css?v=2">
-        <link rel="stylesheet" href="assets/css/productdetails/product-details.css?v=2">
-        <link rel="stylesheet" href="assets/css/orders/my_orders.css?v=2">
+        <link rel="stylesheet" href="assets/css/components.css?v=3">
+        <link rel="stylesheet" href="assets/css/general.css?v=3">
+        <link rel="stylesheet" href="assets/css/banner.css?v=3">
+        <link rel="stylesheet" href="assets/css/footer.css?v=3">
+        <link rel="stylesheet" href="assets/css/index/index.css?v=3">
+        <link rel="stylesheet" href="assets/css/whatsapp/whatsapp.css?v=3">
+        <link rel="stylesheet" href="assets/css/loginsus/login.css?v=3">
+        <link rel="stylesheet" href="assets/css/loginsus/suscription.css?v=3">
+        <link rel="stylesheet" href="assets/css/productdetails/product-details.css?v=3">
+        <link rel="stylesheet" href="assets/css/orders/my_orders.css?v=3">
+        <link rel="stylesheet" href="assets/css/home/home.css?v=3">
+<?php if (!empty($extra_css) && is_array($extra_css)) { foreach ($extra_css as $css) { ?>
+        <link rel="stylesheet" href="<?= ui_e($css) ?>">
+<?php } } ?>
+        <style id="brand-theme"><?= ui_theme_css() ?></style>
         
         <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
@@ -41,7 +48,7 @@
                 
                 <div class="col-auto">
                     <a href="index.php" class="logo-container">
-                        <img src="assets/images/logo.png" alt="">
+                        <img src="assets/images/logo.png" alt="<?= ui_e(ui_store_name()) ?>">
                     </a>
                 </div>
 
@@ -60,7 +67,7 @@
                         <i class="fa fa-search text-muted"></i>
                     </div>
 
-                    <a href="javascript:void(0)" onclick="openCart();" class="cart-icon-wrapper">
+                    <a href="javascript:void(0)" onclick="openCart();" class="cart-icon-wrapper" aria-label="Abrir carrito">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <circle cx="9" cy="21" r="1"></circle>
                             <circle cx="20" cy="21" r="1"></circle>
@@ -87,11 +94,11 @@
     <div id="side-cart" class="side-cart">
         <div class="cart-header">
             <h3>Tu Carrito</h3>
-            <button class="close-cart" onclick="closeCart()">&times;</button>
+            <button class="close-cart" onclick="closeCart()" aria-label="Cerrar carrito">&times;</button>
         </div>
 
         <div class="cart-body" id="cart-items-container">
-            <div class="empty-cart-msg">Cargando productos...</div>
+            <div class="empty-cart-msg"><p class="empty-sub">Cargando productos...</p></div>
         </div>
 
         <div class="cart-footer">

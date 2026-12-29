@@ -1,15 +1,17 @@
+<?php require_once __DIR__ . '/includes/theme.php'; ?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="nombreEmpresa"></title>
+    <title id="nombreEmpresa"><?= ui_e(ui_store_name()) ?></title>
     <link rel="icon" href="assets/images/favicon.ico">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/tokens.css?v=2">
     <link rel="stylesheet" href="assets/css/fontawesome.css">
     <link rel="stylesheet" href="assets/css/components.css?v=2">
-    <link rel="stylesheet" href="assets/css/checkout/checkout.css?v=2">
+    <link rel="stylesheet" href="assets/css/checkout/checkout.css?v=3">
+    <style id="brand-theme"><?= ui_theme_css() ?></style>
 </head>
 <body>
 
@@ -122,6 +124,7 @@
 
 <script src="assets/js/general.js"></script>
 <script src="assets/js/checkout/checkout.js"></script>
+<script src="assets/js/ui/ui-enhance.js?v=3"></script>
 <script type="text/javascript" src="https://checkout.wompi.co/widget.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
