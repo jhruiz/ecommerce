@@ -140,6 +140,33 @@
     margin: 40px 0 100px;
 }
 
+.status-lead {
+    font-size: 1.1rem;
+}
+
+.status-next {
+    padding: 20px 24px;
+    border-radius: var(--r-lg);
+    background: var(--bg-subtle);
+}
+
+.status-actions {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+@media (min-width: 768px) {
+    .status-actions { flex-direction: row; }
+}
+
+.status-actions .btn-apple-secondary {
+    padding: 16px 24px;
+    font-size: 1rem;
+    text-align: center;
+}
+
 /* Utilidades de revelado (ui-enhance.js añade .is-visible) */
 .js .reveal {
     opacity: 0;
