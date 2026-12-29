@@ -246,6 +246,7 @@
 
 .orders-page .apple-card { background: #fff; border-radius: 16px; border: 1px solid var(--line-soft); box-shadow: var(--shadow-1); margin-bottom: 20px; overflow: hidden; }
 .orders-page .apple-card h5 { font-weight: 800; letter-spacing: -0.02em; }
+.orders-page .apple-card { text-align: left; height: auto; }
 .orders-detail { min-height: 500px; }
 .orders-empty { display: flex; flex-direction: column; justify-content: center; min-height: 500px; }
 .orders-empty-icon { color: var(--brand); opacity: 0.35; }
