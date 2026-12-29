@@ -63,10 +63,10 @@
 <script src="https://cdn.jsdelivr.net/gh/mgalante/jquery.redirect@1.2.0/jquery.redirect.js"></script>
 
 <!-- Additional Scripts -->
-<script src="assets/js/general.js"></script>
-<script src="assets/js/index/index.js"></script>
+<script src="assets/js/general.js?v=3"></script>
+<script src="assets/js/index/index.js?v=3"></script>
 <script src="assets/js/ui/ui-enhance.js?v=3"></script>
-<script src="assets/js/login/login.js"></script>
-<script src="assets/js/footer/footer.js"></script>
+<script src="assets/js/login/login.js?v=3"></script>
+<script src="assets/js/footer/footer.js?v=3"></script>
 </body>
 </html>

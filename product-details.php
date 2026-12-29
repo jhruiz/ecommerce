@@ -68,4 +68,4 @@
 ?>
   
 <script src="assets/js/zoom/jquery.elevatezoom.js"></script>
-<script src="assets/js/pdrdetails/details.js"></script>
+<script src="assets/js/pdrdetails/details.js?v=3"></script>

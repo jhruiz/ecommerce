@@ -122,7 +122,7 @@
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
 
-<script src="assets/js/general.js"></script>
+<script src="assets/js/general.js?v=3"></script>
 <script src="assets/js/checkout/checkout.js"></script>
 <script src="assets/js/ui/ui-enhance.js?v=3"></script>
 <script type="text/javascript" src="https://checkout.wompi.co/widget.js"></script>
