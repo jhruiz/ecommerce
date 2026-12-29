@@ -1,0 +1,152 @@
+/* Página Sobre nosotros (solo se carga en about-us.php vía $extra_css) */
+
+.page-hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: var(--brand-grad);
+    color: var(--on-brand);
+    padding: clamp(40px, 8vw, 80px) 0;
+    text-align: center;
+}
+
+.page-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -40%;
+    right: -6%;
+    width: clamp(200px, 36vw, 440px);
+    height: clamp(200px, 36vw, 440px);
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.32), rgba(255, 255, 255, 0) 70%);
+}
+
+.page-hero h1 {
+    margin: 0;
+    font-size: var(--fs-display);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    color: inherit;
+}
+
+.text-primary-apple {
+    color: var(--brand-ink);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.section-title-apple {
+    font-size: clamp(1.75rem, 4vw, 2.75rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.12;
+    color: var(--text);
+}
+
+.about-text {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--text-2);
+}
+
+.rounded-apple {
+    border-radius: var(--r-xl);
+}
+
+.about-photo {
+    box-shadow: var(--shadow-brand);
+}
+
+.apple-divider {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--line), transparent);
+    margin: 0;
+}
+
+.about-subtitle {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text);
+}
+
+.map-container-apple {
+    aspect-ratio: 16 / 10;
+    width: 100%;
+    overflow: hidden;
+    border-radius: var(--r-xl);
+    box-shadow: var(--shadow-2);
+    background: var(--bg-subtle);
+}
+
+.map-container-apple iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.contact-card-apple {
+    padding: 8px 20px;
+    border: 1px solid var(--brand-tint-2);
+    border-radius: var(--r-lg);
+    background: var(--brand-tint);
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 0;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+
+.contact-item + .contact-item {
+    border-top: 1px solid var(--brand-tint-2);
+}
+
+.contact-item i {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--brand-grad);
+    color: var(--on-brand);
+    font-size: 1rem;
+}
+
+.social-pills-apple {
+    display: flex;
+    gap: 10px;
+}
+
+.social-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--brand-tint);
+    color: var(--brand-ink);
+    text-decoration: none;
+    transition: background var(--dur) var(--ease), color var(--dur) var(--ease), transform var(--dur) var(--ease);
+}
+
+.social-pill:hover {
+    background: var(--brand-grad);
+    color: var(--on-brand);
+    text-decoration: none;
+    transform: translateY(-2px);
+}
