@@ -1,37 +1,192 @@
 .apple-footer {
-    /* Un gris muy suave (F5F5F7 es el estándar de Apple) para separar del blanco */
-    background-color: #f8f9fa !important; 
-    border-top: 1px solid #e1e1e3 !important; /* Línea de separación sutil */
-    padding-top: 60px !important;
-    padding-bottom: 20px !important;
-    margin-top: 80px !important; /* Espacio para que no choque con el paginador */
+    position: relative;
+    margin-top: 80px;
+    padding: 64px 0 24px;
+    background: linear-gradient(180deg, #14161b 0%, #0f1115 55%, var(--brand-dark) 220%);
+    color: #c7c7cc;
     font-family: inherit;
-    color: #1d1d1f;
+    overflow: hidden;
 }
 
-/* Mejorar la legibilidad de los títulos del footer */
-.footer-subtitle {
-    font-weight: 700 !important;
-    font-size: 0.9rem !important;
-    color: #000000 !important;
+/* Línea de acento de marca en el borde superior */
+.apple-footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--brand-grad);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+@media (min-width: 768px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (min-width: 1200px) {
+    .footer-grid { grid-template-columns: 1.6fr 1fr 1fr 1.3fr; gap: 48px; }
+}
+
+.footer-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.footer-text {
+    max-width: 34ch;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #aeaeb4;
     margin-bottom: 20px;
 }
 
-/* Links más finos y elegantes */
-.footer-links a, .footer-links-contact li {
-    color: #424245 !important;
-    font-size: 0.85rem !important;
+.footer-subtitle {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.footer-links,
+.footer-links-contact {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-links li,
+.footer-links-contact li {
+    margin-bottom: 10px;
+    font-size: 0.92rem;
+}
+
+.footer-links a {
+    color: #c7c7cc;
     text-decoration: none;
-    transition: color 0.2s;
+    transition: color var(--dur) var(--ease);
 }
 
 .footer-links a:hover {
-    color: #0066cc !important;
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: var(--brand);
+    text-underline-offset: 4px;
 }
 
-/* La línea del copyright un poco más tenue */
-.footer-bottom {
-    border-top: 1px solid #d2d2d7 !important;
+.footer-links-contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #c7c7cc;
+}
+
+.footer-links-contact i {
+    flex: 0 0 18px;
+    margin-top: 3px;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Redes en círculos */
+.footer-socials {
+    display: flex;
+    gap: 10px;
+}
+
+.footer-socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    text-decoration: none;
+    transition: background var(--dur) var(--ease), transform var(--dur) var(--ease);
+}
+
+.footer-socials a:hover {
+    background: var(--brand-grad);
+    color: var(--on-brand);
+    transform: translateY(-2px);
+}
+
+/* Medios de pago como píldoras de texto */
+.footer-payments {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 16px;
     margin-top: 40px;
-    padding-top: 25px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-payments-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.payment-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.payment-pills li {
+    padding: 6px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--r-pill);
+    background: rgba(255, 255, 255, 0.07);
+    color: #e5e5ea;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+/* Barra inferior */
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+    text-align: center;
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 0.82rem;
+    color: #9a9aa1;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+.footer-bottom strong {
+    color: #ffffff;
+}
+
+@media (min-width: 768px) {
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+    }
 }
