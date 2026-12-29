@@ -1,6 +1,6 @@
 .registration-wrapper {
-    background-color: #f5f5f7;
-    padding: 60px 0;
+    background: linear-gradient(180deg, var(--brand-2) 0, var(--brand) 260px, var(--brand-tint) 261px);
+    padding: 56px 0 72px;
 }
 
 .apple-form-card {
@@ -8,8 +8,8 @@
     max-width: 800px; /* Un poco más ancho para los campos en fila */
     margin: 0 auto;
     padding: 50px;
-    border-radius: 24px;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+    border-radius: var(--r-xl);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
 }
 
 .form-header {
@@ -18,8 +18,9 @@
 }
 
 .form-header h2 {
-    font-size: 32px;
-    font-weight: 600;
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
     color: #1d1d1f;
 }
 

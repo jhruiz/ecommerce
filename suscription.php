@@ -16,18 +16,18 @@
                     <h3 class="section-subtitle">Información Personal</h3>
                     <div class="apple-row">
                         <div class="apple-group">
-                            <input name="name" type="text" id="name" placeholder="Nombres*" required>
+                            <input name="name" type="text" id="name" placeholder="Nombres*" aria-label="Nombres*" required>
                         </div>
                         <div class="apple-group">
-                            <input name="lastnames" type="text" id="lastnames" placeholder="Apellidos*" required>
+                            <input name="lastnames" type="text" id="lastnames" placeholder="Apellidos*" aria-label="Apellidos*" required>
                         </div>
                     </div>
                     <div class="apple-row">
                         <div class="apple-group">
-                            <input name="identification" type="text" id="identification" placeholder="Identificación*" required>
+                            <input name="identification" type="text" id="identification" placeholder="Identificación*" aria-label="Identificación*" required>
                         </div>
                         <div class="apple-group">
-                            <input name="email" type="email" id="email" placeholder="Correo electrónico*" required>
+                            <input name="email" type="email" id="email" placeholder="Correo electrónico*" aria-label="Correo electrónico*" required>
                         </div>
                     </div>
                 </div>
@@ -36,23 +36,23 @@
                     <h3 class="section-subtitle">Ubicación de entrega</h3>
                     <div class="apple-row three-cols">
                         <div class="apple-group">
-                            <select name="countries" id="countries" required>
+                            <select name="countries" id="countries" aria-label="País*" required>
                                 <option value="" disabled selected>País*</option>
                             </select>
                         </div>
                         <div class="apple-group">
-                            <select name="dptos" id="dptos" required>
+                            <select name="dptos" id="dptos" aria-label="Departamento*" required>
                                 <option value="" disabled selected>Departamento*</option>
                             </select>
                         </div>
                         <div class="apple-group">
-                            <select name="cities" id="cities" required>
+                            <select name="cities" id="cities" aria-label="Ciudad*" required>
                                 <option value="" disabled selected>Ciudad*</option>
                             </select>
                         </div>
                     </div>
                     <div class="apple-group full-width">
-                        <input name="direction" type="text" id="direction" placeholder="Dirección exacta (Calle, Carrera, Apto)*">
+                        <input name="direction" type="text" id="direction" placeholder="Dirección exacta (Calle, Carrera, Apto)*" aria-label="Dirección exacta (Calle, Carrera, Apto)*">
                     </div>
                 </div>
 
@@ -60,10 +60,10 @@
                     <h3 class="section-subtitle">Contacto</h3>
                     <div class="apple-row">
                         <div class="apple-group">
-                            <input name="telephone" type="text" id="telephone" placeholder="Teléfono fijo">
+                            <input name="telephone" type="text" id="telephone" placeholder="Teléfono fijo" aria-label="Teléfono fijo">
                         </div>
                         <div class="apple-group">
-                            <input name="cellphone" type="text" id="cellphone" placeholder="Celular*">
+                            <input name="cellphone" type="text" id="cellphone" placeholder="Celular*" aria-label="Celular*">
                         </div>
                     </div>
                 </div>
@@ -72,10 +72,10 @@
                     <h3 class="section-subtitle">Seguridad</h3>
                     <div class="apple-row">
                         <div class="apple-group">
-                            <input name="password" type="password" id="password" placeholder="Contraseña">
+                            <input name="password" type="password" id="password" placeholder="Contraseña" aria-label="Contraseña">
                         </div>
                         <div class="apple-group">
-                            <input name="password_two" type="password" id="password_two" placeholder="Repetir contraseña">
+                            <input name="password_two" type="password" id="password_two" placeholder="Repetir contraseña" aria-label="Repetir contraseña">
                         </div>
                     </div>
                 </div>

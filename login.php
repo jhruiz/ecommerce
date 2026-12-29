@@ -7,18 +7,18 @@
   <div class="container">
     <div class="apple-login-card">
       <div class="login-header">
-        <img src="assets/images/logo.png" alt="" class="login-logo" style="max-width: 150px; height: auto; margin-bottom: 0px;">
+        <img src="assets/images/logo.png" alt="<?= ui_e(ui_store_name()) ?>" class="login-logo">
         <h2>Iniciar sesión</h2>
         <p>Usa tu cuenta de <span id="nombreEmpresaLogin"></span> para comprar.</p>
       </div>
 
       <div class="login-body">
         <div class="apple-input-group">
-          <input type="text" id="user" placeholder="Usuario" autocomplete="off" required>
+          <input type="text" id="user" placeholder="Usuario" aria-label="Usuario" autocomplete="off" required>
         </div>
         
         <div class="apple-input-group">
-          <input type="password" id="password" placeholder="Contraseña" autocomplete="off" required>
+          <input type="password" id="password" placeholder="Contraseña" aria-label="Contraseña" autocomplete="off" required>
         </div>
 
         <div class="login-actions">
