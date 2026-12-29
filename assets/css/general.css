@@ -66,14 +66,25 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #f2f2f2;
+    background: var(--brand-grad);
+}
+
+.cart-header .close-cart {
+    background: rgba(255, 255, 255, 0.22);
+    color: var(--on-brand);
+}
+
+.cart-header .close-cart:hover {
+    background: rgba(255, 255, 255, 0.38);
+    color: var(--on-brand);
 }
 
 .cart-header h3 {
-    font-size: 20px;
-    font-weight: 600;
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
     margin: 0;
-    color: #1d1d1f;
+    color: var(--on-brand);
 }
 
 /* 4. El área de items (Aquí irá el scroll) */
@@ -100,9 +111,10 @@
 }
 
 .summary-line.total {
-    font-size: 19px;
-    font-weight: 600;
-    color: #1d1d1f;
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--brand-ink);
     margin-top: 15px;
     padding-top: 15px;
     border-top: 1px solid #d2d2d7;
@@ -311,10 +323,21 @@
 /* Alineación del precio total a la derecha */
 .cart-item-total-price {
     margin-left: auto;
-    font-weight: 600;
+    font-weight: 800;
     font-size: 14px;
-    color: #1d1d1f;
+    color: var(--brand-ink);
     white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .side-cart.active .cart-item {
+        animation: cart-item-in 0.35s var(--ease-out) both;
+    }
+}
+
+@keyframes cart-item-in {
+    from { opacity: 0; transform: translateX(12px); }
+    to { opacity: 1; transform: none; }
 }
 
 /* El tamaño del logo del header se define en banner.css (.logo-container img) */

@@ -13,7 +13,7 @@ body { background-color: #f5f5f7 !important; font-family: inherit; color: #1d1d1
 
 .step-title { font-size: 20px; font-weight: 700; display: flex; align-items: center; margin-bottom: 25px; }
 .step-title span {
-    background: #1d1d1f; color: #fff; width: 28px; height: 28px;
+    background: var(--brand-grad); color: var(--on-brand); width: 28px; height: 28px;
     display: inline-flex; align-items: center; justify-content: center;
     border-radius: 50%; font-size: 14px; margin-right: 12px;
 }
@@ -24,12 +24,37 @@ body { background-color: #f5f5f7 !important; font-family: inherit; color: #1d1d1
 .summary-product { display: flex; align-items: center; margin-bottom: 15px; }
 .summary-product img { width: 50px; height: 50px; object-fit: contain; background: #fbfbfd; border-radius: 8px; margin-right: 12px; }
 
-.total-row { border-top: 1px solid #d2d2d7; font-size: 22px; font-weight: 700; }
+.total-row { border-top: 1px solid #d2d2d7; font-size: 22px; font-weight: 800; color: var(--brand-ink); }
 
 .payment-item {
-    display: block; padding: 15px; border: 1px solid #d2d2d7;
+    display: block; padding: 16px; border: 1.5px solid #d2d2d7;
     border-radius: 12px; margin-bottom: 10px; cursor: pointer;
+    font-weight: 600;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
+
+.payment-item:hover { border-color: var(--brand); }
+
+.payment-item input { accent-color: var(--brand); }
+
+/* Método elegido: :has() y, como respaldo, la clase que añade ui-enhance.js */
+.payment-item:has(input:checked),
+.payment-item.is-selected {
+    border-color: var(--brand);
+    background: var(--brand-tint);
+    box-shadow: 0 0 0 3px var(--brand-tint-2);
+}
+
+.secure-text { font-weight: 600; color: var(--text-2); }
+.secure-text .fa { color: var(--success); }
+
+.back-link { font-weight: 600; color: var(--brand-ink); text-decoration: none; }
+.back-link:hover { color: var(--brand-ink); text-decoration: underline; }
+
+.apple-input { border-radius: 12px; border: 1px solid #d2d2d7; padding: 12px 14px; height: auto; }
+.apple-input:focus { border-color: var(--brand); box-shadow: 0 0 0 4px var(--brand-tint-2); }
+
+.checkout-header { box-shadow: var(--shadow-1); }
 
 /* Separación del botón "Cambiar mi información" dentro de la caja de datos */
 .client-data-box .btn-apple-secondary { margin-top: 15px; }
