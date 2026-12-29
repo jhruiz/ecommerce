@@ -7,9 +7,9 @@
     <title id="nombreEmpresa"><?= ui_e(ui_store_name()) ?></title>
     <link rel="icon" href="assets/images/favicon.ico">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/tokens.css?v=2">
+    <link rel="stylesheet" href="assets/css/tokens.css?v=3">
     <link rel="stylesheet" href="assets/css/fontawesome.css">
-    <link rel="stylesheet" href="assets/css/components.css?v=2">
+    <link rel="stylesheet" href="assets/css/components.css?v=3">
     <link rel="stylesheet" href="assets/css/checkout/checkout.css?v=3">
     <style id="brand-theme"><?= ui_theme_css() ?></style>
 </head>
